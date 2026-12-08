@@ -73,6 +73,10 @@ a:visited {
 	color: #3A658F;
 }
 
+a:hover{
+	color: #96C4C9;
+}
+
 p {
 	padding: 10px;
 }
