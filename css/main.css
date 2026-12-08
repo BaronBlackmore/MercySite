@@ -64,6 +64,6 @@ body{
 	height: 200px;
 }
 
-a{
+a:link {
 	color: #3A658F;
 }
