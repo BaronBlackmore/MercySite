@@ -58,7 +58,7 @@ body{
 	color:white;
 	text-align: center;
 	font-size: 2em;
-	font: newsreader-main;
+	font-family: "Newsreader", serif;
 }
 
 .pad{
