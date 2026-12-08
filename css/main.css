@@ -67,3 +67,11 @@ body{
 a:link {
 	color: #3A658F;
 }
+
+a:visited {
+	color: #3A658F;
+}
+
+p {
+	padding: 10px;
+}
